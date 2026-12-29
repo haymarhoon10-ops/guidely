@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+node_modules/
+frontend/dist/
+backend/data/faiss.index
+backend/data/metadata.json
+backend/data/embedding_cache.json
+backend/data/query_logs.jsonl
+backend/data/metrics.json
+backend/data/uploads/
+.pytest_cache/
+.DS_Store
+Thumbs.db

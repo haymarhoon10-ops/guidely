@@ -1,0 +1,16 @@
+Engineering Onboarding and Local Setup Guide
+
+1. First Week Checklist
+Welcome to the Support Engineering team. During your first week, complete your Okta MFA setup, join the #engineering, #support-eng, and #incidents Slack channels, and schedule a 30-minute pairing session with your onboarding buddy. Complete the mandatory security awareness training module in LearnHub before your fifth business day.
+
+2. Required Local Development Tools
+Install Git 2.40 or newer, Python 3.11, Node.js 20 LTS, and Docker Desktop. Configure your Git identity with your company email address and enable SSH commit signing using an Ed25519 key uploaded to our internal Git server.
+
+3. Cloning and Running Services Locally
+Clone the core monorepo from git.guidely.internal/platform/core-api. Copy .env.example to .env and pull shared sandbox secrets using the command `vault-sync pull --env local`. Start Postgres and Redis containers with `docker compose up -d db redis`, then run database migrations using `alembic upgrade head`.
+
+4. Code Review and Pull Request Standards
+Every pull request requires at least one approving review from a CODEOWNER and passing CI checks (linting, unit tests, and integration tests). Keep pull requests small—ideally under 400 changed lines—and include a short test plan in the PR description. Never force-push directly to the main branch.
+
+5. Staging Environment Access
+The shared staging environment is deployed automatically on every merge to main and is reachable at https://staging.guidely.internal. Synthetic test customer accounts are refreshed every Sunday at 02:00 UTC.

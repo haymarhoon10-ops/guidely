@@ -1,0 +1,19 @@
+Support Engineering and Internal Knowledge FAQ
+
+Q: How do I reset my Okta SSO or VPN password?
+A: Visit the self-service identity portal at id.guidely.internal and click Reset Credentials. If your MFA device is lost or replaced, open an urgent ticket in the #it-helpdesk Slack channel or email helpdesk@guidely.internal with a government ID check scheduled by IT.
+
+Q: How do I request access to a production database or AWS account?
+A: Production access is granted on a temporary just-in-time basis using AccessHub. Submit an AccessHub request specifying the environment, ticket number, and duration (maximum 4 hours for read-write access). Your team lead must approve the request before temporary credentials are issued.
+
+Q: What are the customer support SLA response times?
+A: Enterprise plan customers receive a 15-minute first response SLA for Severity 1 outages and a 1-hour SLA for Severity 2 degraded performance. Business plan customers receive a 1-hour SLA for Severity 1 and 4 hours for Severity 2. Starter plan customers receive responses within 1 business day during Monday to Friday, 9:00 AM to 6:00 PM UTC.
+
+Q: How do customers rotate their API keys?
+A: Customers can generate a secondary API key in Settings -> Developer -> API Keys while keeping their primary key active. Both keys remain valid for a 24-hour overlap window so services can migrate with zero downtime, after which the old key can be revoked safely.
+
+Q: What is the default API rate limit and how can we increase it?
+A: Standard Business accounts have a rate limit of 600 requests per minute per workspace, while Enterprise accounts default to 3,000 requests per minute. Support engineers can request a temporary burst limit up to 6,000 requests per minute by filing a Platform Capacity ticket with the customer account ID and expected traffic window.
+
+Q: Where do I report a suspected phishing email?
+A: Do not click links or download attachments. Forward the email as an attachment to security@guidely.internal and click the Report Phishing button in Gmail so the security team can quarantine similar messages across the organization.

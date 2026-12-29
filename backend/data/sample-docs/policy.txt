@@ -1,0 +1,16 @@
+Company Workplace and Security Policy
+
+1. Remote and Hybrid Work Policy
+Employees in engineering, support, and product teams follow a hybrid schedule with two in-office days per week on Tuesdays and Thursdays. Fully remote arrangements are available for employees living more than 60 kilometers from an office after manager and HR approval. Core collaboration hours are 10:00 AM to 3:00 PM local time, during which teammates are expected to respond to Slack messages within 30 minutes.
+
+2. Paid Time Off and Leave Policy
+Full-time employees receive 22 days of Paid Time Off (PTO) per calendar year, accrued monthly. Up to 5 unused PTO days may roll over into the next year, and rolled-over days must be used before March 31. Sick leave is separate from PTO and includes up to 12 paid days per year. For planned vacations longer than 3 consecutive days, employees must submit a request in the HR portal at least 14 days in advance. Parental leave provides 16 weeks of fully paid leave for primary caregivers and 8 weeks for secondary caregivers.
+
+3. Equipment and Home Office Stipend
+Every new hire receives a company laptop, a 27-inch monitor, and a one-time $800 home office stipend to purchase a desk, ergonomic chair, or lighting. Laptops are refreshed every 3 years. Lost or stolen devices must be reported to IT Security at security@guidely.internal within 2 hours so remote wipe can be triggered immediately.
+
+4. Information Security and Password Policy
+All company accounts require single sign-on (SSO) and hardware or authenticator-app multi-factor authentication (MFA). Passwords must be at least 14 characters long and stored only in the company password manager (1Password). Sharing production credentials in Slack, email, or Git repositories is strictly prohibited. Customer data may never be downloaded to personal devices or uploaded to unapproved third-party AI tools.
+
+5. Data Retention and Access Reviews
+Production logs are retained for 90 days in hot storage and archived for 1 year for compliance auditing. Engineering managers must complete quarterly access reviews during the first week of January, April, July, and October to revoke unused repository and cloud permissions.

@@ -1,0 +1,18 @@
+On-Call and Incident Response Runbook
+
+1. Incident Severity Definitions
+Severity 1 (SEV-1): Complete production outage, data loss risk, or authentication failure affecting more than 20% of customers. Requires immediate response within 15 minutes, 24/7.
+Severity 2 (SEV-2): Major feature degradation or elevated API error rate above 5% with a partial workaround available. Requires response within 30 minutes.
+Severity 3 (SEV-3): Minor bug or non-critical internal tooling failure handled during regular business hours.
+
+2. Declaring an Incident
+When a SEV-1 or SEV-2 issue is detected, run `/incident start` in Slack to create a dedicated incident channel and page the primary on-call engineer via PagerDuty. Assign two roles immediately: an Incident Commander (IC) to coordinate communication and a Tech Lead to drive root-cause investigation and mitigation.
+
+3. Customer Status Page Updates
+For SEV-1 and SEV-2 incidents impacting customers, publish the first status update on status.guidely.internal within 15 minutes of confirmation. Post follow-up updates every 30 minutes until the issue is resolved, even if investigation is still ongoing.
+
+4. Mitigation and Rollback Steps
+Always prioritize restoring customer service before performing deep forensic debugging. If a recent deployment correlates with error spikes in Datadog, immediately roll back to the previous healthy release tag using `deploy-ctl rollback --env prod`. Capture heap dumps or log snapshots before restarting stuck pods.
+
+5. Blameless Postmortems
+Every SEV-1 and SEV-2 incident requires a blameless postmortem document published within 48 hours of resolution. The postmortem must include a UTC timeline, customer impact summary, root cause analysis, and at least two concrete follow-up action items with owners and due dates tracked in Jira.
